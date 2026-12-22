@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a free class | Three Mats</title>
+  <meta name="description" content="Book a free first class in karate, kung fu or MMA.">
+  <meta name="theme-color" content="#0f0e0e">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/settings.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Header: the same on every page -->
+<header class="site-header">
+  <a class="logo" href="index.html">Three Mats</a>
+  <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Main">
+    <div class="menu-group">
+      <button type="button" aria-expanded="false">Classes</button>
+      <div class="menu-list">
+        <a href="karate.html">Karate</a>
+        <a href="kung-fu.html">Kung fu</a>
+        <a href="mma.html">MMA</a>
+        <a href="kids.html">Kids</a>
+      </div>
+    </div>
+    <a href="timetable.html">Timetable</a>
+    <a href="fees.html">Fees</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a class="button" href="contact.html" aria-current="page">Book a free class</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="section contact">
+  <div>
+    <h1>Book your free class</h1>
+    <p class="lead">Tell us which class you want to try, and we will fix a day with you.</p>
+    <dl>
+      <div><dt>Phone</dt><dd><a href="tel:+910000000000">+91 00000 00000</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:hello@example.com">hello@example.com</a></dd></div>
+      <div><dt>Address</dt><dd>12 Sample Street, Your City</dd></div>
+      <div><dt>Open</dt><dd>Monday to Saturday, 6:00 am to 9:00 pm</dd></div>
+    </dl>
+  </div>
+
+  <form class="contact-form" novalidate>
+    <label for="name">Your name</label>
+    <input id="name" name="name" autocomplete="name" maxlength="80" aria-describedby="name-error">
+    <p class="field-error" id="name-error" hidden>Enter your name.</p>
+
+    <label for="phone">Phone number</label>
+    <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="16" aria-describedby="phone-error">
+    <p class="field-error" id="phone-error" hidden>Enter a phone number with at least 10 digits.</p>
+
+    <label for="art">Class you want to try</label>
+    <select id="art" name="art" aria-describedby="art-error">
+      <option value="">Choose a class</option>
+      <option>Karate</option>
+      <option>Kung fu</option>
+      <option>MMA</option>
+    </select>
+    <p class="field-error" id="art-error" hidden>Choose a class.</p>
+
+    <label for="plan">Fee plan</label>
+    <select id="plan" name="plan">
+      <option value="">Not decided yet</option>
+      <option value="child">Children</option>
+      <option value="one">One art</option>
+      <option value="all">All three arts</option>
+    </select>
+
+    <label for="message">Message (optional)</label>
+    <textarea id="message" name="message" rows="3" maxlength="600"></textarea>
+
+    <button class="button" type="submit">Send on WhatsApp</button>
+    <p class="form-note" role="status" hidden></p>
+  </form>
+</section>
+
+</main>
+
+<!-- Footer: the same on every page -->
+<footer class="site-footer">
+  <div>
+    <a class="logo" href="index.html">Three Mats</a>
+    <p>Karate, kung fu and MMA classes for children and adults.</p>
+  </div>
+  <div>
+    <h3>Classes</h3>
+    <ul>
+      <li><a href="karate.html">Karate</a></li>
+      <li><a href="kung-fu.html">Kung fu</a></li>
+      <li><a href="mma.html">MMA</a></li>
+      <li><a href="kids.html">Kids</a></li>
+    </ul>
+  </div>
+  <div>
+    <h3>Academy</h3>
+    <ul>
+      <li><a href="timetable.html">Timetable</a></li>
+      <li><a href="fees.html">Fees</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+  <address>
+    <h3>Visit us</h3>
+    12 Sample Street, Your City<br>
+    Monday to Saturday, 6:00 am to 9:00 pm<br>
+    <a href="tel:+910000000000">+91 00000 00000</a><br>
+    <a href="mailto:hello@example.com">hello@example.com</a>
+  </address>
+  <p>© 2026 Three Mats. Sample site: the academy details, coaches, timetable and fees are examples. Photos from Unsplash.</p>
+</footer>
+
+</body>
+</html>

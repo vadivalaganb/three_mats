@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fees | Three Mats</title>
+  <meta name="description" content="Monthly, quarterly and yearly fees for karate, kung fu and MMA classes.">
+  <meta name="theme-color" content="#0f0e0e">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/settings.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Header: the same on every page -->
+<header class="site-header">
+  <a class="logo" href="index.html">Three Mats</a>
+  <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Main">
+    <div class="menu-group">
+      <button type="button" aria-expanded="false">Classes</button>
+      <div class="menu-list">
+        <a href="karate.html">Karate</a>
+        <a href="kung-fu.html">Kung fu</a>
+        <a href="mma.html">MMA</a>
+        <a href="kids.html">Kids</a>
+      </div>
+    </div>
+    <a href="timetable.html">Timetable</a>
+    <a href="fees.html" aria-current="page">Fees</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a class="button" href="contact.html">Book a free class</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="section fees">
+  <div class="section-head">
+    <h1>Class fees</h1>
+    <div class="switch" role="group" aria-label="How will you pay?">
+      <button type="button" data-period="monthly" aria-pressed="true">Monthly</button>
+      <button type="button" data-period="quarterly" aria-pressed="false">Quarterly</button>
+      <button type="button" data-period="yearly" aria-pressed="false">Yearly</button>
+    </div>
+  </div>
+  <div class="plans" aria-live="polite">
+    <article class="plan" data-plan="child">
+      <h3>Children</h3>
+      <p class="price"></p>
+      <p class="price-time"></p>
+      <p class="saving"></p>
+      <ul class="check-list">
+        <li>Ages 6 to 15</li>
+        <li>Karate or kung fu</li>
+        <li>All children&rsquo;s classes in one art</li>
+      </ul>
+      <a class="button outline" href="contact.html#child">Join this plan</a>
+    </article>
+    <article class="plan main" data-plan="all">
+      <h3>All three arts</h3>
+      <p class="price"></p>
+      <p class="price-time"></p>
+      <p class="saving"></p>
+      <ul class="check-list">
+        <li>Adults, from 16 years</li>
+        <li>Karate, kung fu and MMA</li>
+        <li>Every adult class on the timetable</li>
+      </ul>
+      <a class="button" href="contact.html#all">Join this plan</a>
+    </article>
+    <article class="plan" data-plan="one">
+      <h3>One art</h3>
+      <p class="price"></p>
+      <p class="price-time"></p>
+      <p class="saving"></p>
+      <ul class="check-list">
+        <li>Adults, from 16 years</li>
+        <li>Karate, kung fu or MMA</li>
+        <li>Every adult class in that art</li>
+      </ul>
+      <a class="button outline" href="contact.html#one">Join this plan</a>
+    </article>
+  </div>
+  <p class="note">Admission of ₹500 is paid once, when you join. Uniform and gloves are separate.</p>
+</section>
+
+<section class="section questions light">
+  <h2>Common questions</h2>
+  <div>
+    <details open>
+      <summary>What is included?</summary>
+      <p>Every class on the timetable for your plan. Uniform, gloves and competition entry are separate.</p>
+    </details>
+    <details>
+      <summary>Can I change my art later?</summary>
+      <p>Yes. Tell us before your next payment.</p>
+    </details>
+    <details>
+      <summary>Do I need to buy a uniform first?</summary>
+      <p>Not for the free class. A T-shirt and track pants are enough.</p>
+    </details>
+    <details>
+      <summary>Do I need to be fit before I start?</summary>
+      <p>No. You go at your own pace, and fitness builds with regular classes. If you have an injury or a health condition, ask your doctor first and tell the coach.</p>
+    </details>
+  </div>
+</section>
+
+<section class="cta">
+  <img src="https://images.unsplash.com/photo-1656653121526-a1458317b790?auto=format&fit=crop&q=70&w=1600" alt="" loading="lazy">
+  <h2>Your first class is free</h2>
+  <p>Wear a T-shirt and track pants, bring water, and come 10 minutes early.</p>
+  <a class="button" href="contact.html">Book a free class</a>
+</section>
+
+</main>
+
+<a class="whatsapp" href="contact.html">WhatsApp us</a>
+
+<!-- Footer: the same on every page -->
+<footer class="site-footer">
+  <div>
+    <a class="logo" href="index.html">Three Mats</a>
+    <p>Karate, kung fu and MMA classes for children and adults.</p>
+  </div>
+  <div>
+    <h3>Classes</h3>
+    <ul>
+      <li><a href="karate.html">Karate</a></li>
+      <li><a href="kung-fu.html">Kung fu</a></li>
+      <li><a href="mma.html">MMA</a></li>
+      <li><a href="kids.html">Kids</a></li>
+    </ul>
+  </div>
+  <div>
+    <h3>Academy</h3>
+    <ul>
+      <li><a href="timetable.html">Timetable</a></li>
+      <li><a href="fees.html">Fees</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+  <address>
+    <h3>Visit us</h3>
+    12 Sample Street, Your City<br>
+    Monday to Saturday, 6:00 am to 9:00 pm<br>
+    <a href="tel:+910000000000">+91 00000 00000</a><br>
+    <a href="mailto:hello@example.com">hello@example.com</a>
+  </address>
+  <p>© 2026 Three Mats. Sample site: the academy details, coaches, timetable and fees are examples. Photos from Unsplash.</p>
+</footer>
+
+</body>
+</html>

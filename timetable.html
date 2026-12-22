@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Timetable | Three Mats</title>
+  <meta name="description" content="Weekly timetable for karate, kung fu and MMA classes.">
+  <meta name="theme-color" content="#0f0e0e">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/settings.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Header: the same on every page -->
+<header class="site-header">
+  <a class="logo" href="index.html">Three Mats</a>
+  <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Main">
+    <div class="menu-group">
+      <button type="button" aria-expanded="false">Classes</button>
+      <div class="menu-list">
+        <a href="karate.html">Karate</a>
+        <a href="kung-fu.html">Kung fu</a>
+        <a href="mma.html">MMA</a>
+        <a href="kids.html">Kids</a>
+      </div>
+    </div>
+    <a href="timetable.html" aria-current="page">Timetable</a>
+    <a href="fees.html">Fees</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a class="button" href="contact.html">Book a free class</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="section full-week">
+  <div class="section-head">
+    <h1>Timetable</h1>
+    <div class="switch" role="group" aria-label="Show classes for">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="karate" aria-pressed="false">Karate</button>
+      <button type="button" data-filter="kungfu" aria-pressed="false">Kung fu</button>
+      <button type="button" data-filter="mma" aria-pressed="false">MMA</button>
+      <button type="button" data-filter="Children" aria-pressed="false">Children</button>
+    </div>
+  </div>
+  <div class="week"></div>
+  <p class="note">Every class is one hour. Please come 10 minutes early.</p>
+</section>
+
+<section class="cta">
+  <img src="https://images.unsplash.com/photo-1656653121526-a1458317b790?auto=format&fit=crop&q=70&w=1600" alt="" loading="lazy">
+  <h2>Your first class is free</h2>
+  <p>Wear a T-shirt and track pants, bring water, and come 10 minutes early.</p>
+  <a class="button" href="contact.html">Book a free class</a>
+</section>
+
+</main>
+
+<a class="whatsapp" href="contact.html">WhatsApp us</a>
+
+<!-- Footer: the same on every page -->
+<footer class="site-footer">
+  <div>
+    <a class="logo" href="index.html">Three Mats</a>
+    <p>Karate, kung fu and MMA classes for children and adults.</p>
+  </div>
+  <div>
+    <h3>Classes</h3>
+    <ul>
+      <li><a href="karate.html">Karate</a></li>
+      <li><a href="kung-fu.html">Kung fu</a></li>
+      <li><a href="mma.html">MMA</a></li>
+      <li><a href="kids.html">Kids</a></li>
+    </ul>
+  </div>
+  <div>
+    <h3>Academy</h3>
+    <ul>
+      <li><a href="timetable.html">Timetable</a></li>
+      <li><a href="fees.html">Fees</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+  <address>
+    <h3>Visit us</h3>
+    12 Sample Street, Your City<br>
+    Monday to Saturday, 6:00 am to 9:00 pm<br>
+    <a href="tel:+910000000000">+91 00000 00000</a><br>
+    <a href="mailto:hello@example.com">hello@example.com</a>
+  </address>
+  <p>© 2026 Three Mats. Sample site: the academy details, coaches, timetable and fees are examples. Photos from Unsplash.</p>
+</footer>
+
+</body>
+</html>
